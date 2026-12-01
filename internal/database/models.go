@@ -14,6 +14,7 @@ type Collection struct {
 type Flashcard struct {
 	gorm.Model
 	ID        string      `gorm:"primaryKey;type:uuid"`
+	HskLevel  int         `json:"hsk_level"`
 	Chinese   string      `json:"chinese"`
 	Pinyin    string      `json:"pinyin"`
 	English   string      `json:"english"`
